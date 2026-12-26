@@ -1,0 +1,57 @@
+# Lo que se genera al compilar
+/salida/
+/salida.noindex/
+*.app/
+*.iconset/
+*.icns
+*.o
+*.dSYM/
+
+# Firma: nunca se comparte
+/firma-local.txt
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+*.csr
+*.keychain
+*.keychain-db
+*.mobileprovision
+
+# Claves y ajustes propios
+.env
+.env.*
+
+# Datos de la app y copias para volver atrás
+/anterior/
+/capturas/
+/datos/
+/Listas/
+/Inventarios/
+historial.json
+proteccion.json
+cortafuegos.json
+conexiones-api.json
+recordatorios.json
+firmas.json
+firmar.json
+*.log
+*.yar
+*.yara
+huellas.bin
+threatfox.txt
+drop_v*.json
+
+# Inventarios de tus proyectos. El de ejemplo sí se incluye.
+inventario-*.json
+!/ejemplo/inventario-ejemplo.json
+
+# macOS y editores
+.DS_Store
+._*
+.vscode/
+.idea/
+.build/
+xcuserdata/

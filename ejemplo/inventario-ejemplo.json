@@ -1,0 +1,19 @@
+{
+  "proyecto": "Biblioteca de ejemplo",
+  "carpeta": "/Users/ana/Proyectos/biblioteca",
+  "agentes": [
+    { "id": "indice", "nombre": "Indexador", "equipo": "1 · Catálogo", "proveedor": "ejemplo", "modelo": "modelo-grande", "que_hace": "Ordena las fichas por autor." },
+    { "id": "revisor", "nombre": "Revisor", "equipo": "1 · Catálogo", "proveedor": "ejemplo", "modelo": "modelo-corto", "que_hace": "Busca fichas repetidas.", "archivo": "agentes/revisor.py" }
+  ],
+  "procesos": [
+    { "id": "servidor", "nombre": "Catálogo", "coincide_comando": "servidor.py", "puerto": 4501, "siempre_activo": true }
+  ],
+  "inicios_automaticos": [
+    { "id": "com.example.biblioteca", "que_hace": "Ordena las fichas cada noche", "programa": "/Users/ana/Proyectos/biblioteca/tarea.py" }
+  ],
+  "inicios_retirados": [],
+  "puertos_retirados": [4500],
+  "herramientas_locales": [{ "id": "sqlite3", "uso": "Guarda las fichas" }],
+  "servicios_externos": [{ "id": "modelos", "host": "huggingface.co", "uso": "Modelos libres", "estado": "en uso" }],
+  "fuentes_para_la_app": { "salud": "http://127.0.0.1:4501/api/health" }
+}
